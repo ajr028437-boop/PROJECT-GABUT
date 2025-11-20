@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WEB PARIS - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    /* Tambahan styling untuk form dan pesan */
+    #contactForm label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    #contactForm input, #contactForm textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      resize: vertical;
+    }
+    #contactForm button {
+      margin-top: 20px;
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    #contactForm button:hover {
+      background-color: var(--secondary-color);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Section Contact -->
+  <section id="contact" style="max-width: 600px; margin: auto;">
+    <h2>Contact Me</h2>
+    <p>Jika kamu ingin menghubungi saya, silakan isi form di bawah ini atau langsung kirim email.</p>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> paris@gmail.com</p>
+      <p><strong>Telepon:</strong> 0831-2098-7582</p>
+      <p><strong>Alamat:</strong> Cimanggu, Indonesia</p>
+    </div>
+
+    <form id="contactForm">
+      <label for="name">Nama Lengkap:</label>
+      <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+      <label for="message">Pesan:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+      <button type="submit">Kirim Pesan</button>
+    </form>
+
+    <!-- Tempat menampilkan pesan terkirim -->
+    <div id="messageSent" style="margin-top: 20px; padding: 10px; border: 1px solid #4CAF50; background: #e8f5e9; color: #2e7d32; display: none;">
+      Pesan kamu sudah terkirim! Terima kasih 😊
+      <div id="showMessage" style="margin-top: 10px; white-space: pre-wrap;"></div>
+    </div>
+  </section>
+
+  <!-- Tombol Back to Top -->
+  <button id="backToTop" title="Kembali ke atas">⬆</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
